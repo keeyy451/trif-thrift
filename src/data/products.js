@@ -1,0 +1,61 @@
+const products = [
+  {
+    id: '1',
+    name: 'Vintage Adidas Blue Tee',
+    price: 'Rp 150.000',
+    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80',
+    category: 'T-shirts',
+    badge: 'Popular',
+    condition: 'Excellent',
+    size: 'M',
+    description: `Kaos vintage Adidas original ini hadir dalam kondisi yang luar biasa terawat. Warna biru elektriknya masih sangat pekat dan tidak pudar meski telah melalui beberapa kali pencucian, menunjukkan kualitas bahan katun premium yang digunakan pada masanya. Detail jahitan di bagian leher dan lengan masih sangat rapi dan kuat.\n\nMaterial produk terbuat dari 100% heavy cotton yang memberikan struktur unik saat dikenakan, namun tetap memiliki sirkulasi udara yang baik untuk kenyamanan sepanjang hari. Logo ikonik di bagian dada masih terlihat sempurna tanpa ada retakan atau pengelupasan, menjadikannya item koleksi yang sangat berharga bagi para pecinta gaya retro/streetwear.\n\nSangat mudah dipadukan dengan celana jeans washed out atau celana cargo untuk tampilan kasual yang on-point. Produk ini telah melalui proses pembersihan profesional dan siap langsung Anda gunakan. Dapatkan sentuhan autentik era 90-an tanpa harus mengorbankan kualitas dan kebersihan.`,
+  },
+  {
+    id: '2',
+    name: 'Mustard Corduroy Jacket',
+    price: 'Rp 420.000',
+    image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80',
+    category: 'Jackets',
+    badge: 'Classic',
+    condition: 'Very Good',
+    size: 'L',
+    description: `Jaket corduroy warna mustard ini adalah perwujudan gaya klasik yang tak lekang oleh waktu. Tekstur garis-garis khas corduroy memberikan dimensi visual yang menarik sekaligus memberikan kehangatan ekstra saat cuaca dingin. Warna mustard-nya yang hangat memberikan aksen ceria namun tetap terlihat dewasa dan bersahaja.\n\nKondisi jaket ini sangat baik dengan kancing-kancing original yang masih terpasang kuat. Bagian dalam jaket dilengkapi dengan furing lembut yang menambah kenyamanan saat dipakai. Meskipun merupakan barang thrift, jaket ini tidak memiliki cacat berarti seperti noda permanen atau lubang, menjaga integritas desain aslinya tetap terjaga dengan baik.\n\nPadukan dengan kemeja flanel atau turtleneck untuk tampilan bertumpuk yang sangat estetik. Ukuran L yang agak oversized memberikan siluet yang modern dan santai bagi pemakainya. Sebuah investasi fashion yang akan tetap relevan dalam koleksi lemari pakaian Anda selama bertahun-tahun ke depan.`,
+  },
+  {
+    id: '3',
+    name: 'Retro Denim 501 Original',
+    price: 'Rp 350.000',
+    image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80',
+    category: 'Pants',
+    badge: 'Authentic',
+    condition: 'Distressed',
+    size: '32',
+    description: `Denim 501 original ini membawa karakter distres alami yang hanya bisa didapatkan melalui penggunaan bertahun-tahun. Detail ripped di bagian lutut dan paha memberikan nuansa grunge yang autentik dan tidak dibuat-buat di pabrik. Bahan denim tebalnya memberikan keawetan yang legendaris, khas dari produk era lama yang mengutamakan ketahanan.\n\nRitsleting dan kancing tembaga original masih berfungsi dengan sempurna tanpa hambatan. Karakter kainnya yang kaku namun fleksibel telah beradaptasi dengan bentuk tubuh secara alami, memberikan kenyamanan yang tidak akan Anda temukan pada jeans baru. Warna birunya telah memudar secara organik menciptakan gradasi warna yang sangat unik dan estetik.\n\nSangat pas digunakan dengan sneakers putih dan kaos polos untuk tampilan yang minimalis namun penuh karakter. Setiap lipatan dan bekas goresan pada jeans ini menceritakan sebuah sejarah, menjadikannya bukan sekadar pakaian tetapi sebuah karya seni yang dapat dikenakan. Siap menemani petualangan kasual Anda setiap hari.`,
+  },
+  {
+    id: '4',
+    name: 'Essential White Crewneck',
+    price: 'Rp 180.000',
+    image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80',
+    category: 'Sweatshirts',
+    badge: 'Minimalist',
+    condition: 'Like New',
+    size: 'XL',
+    description: `Crewneck putih ini adalah barang esensial yang wajib ada di lemar setiap orang. Terbuat dari campuran fleece katun premium yang menghasilkan tekstur bagian dalam yang sangat lembut dan hangat. Warna putihnya masih sangat bersih dan cerah, menunjukkan bahwa item ini sangat jarang digunakan atau dirawat dengan sangat hati-hati oleh pemilik sebelumnya.\n\nPotongan XL-nya memberikan kesan baggy yang sangat trendi saat ini, cocok untuk gaya streetwear atau minimalis. Bagian rib pada leher dan pergelangan tangan masih kencang dan tidak melar, memberikan siluet yang tetap rapi saat dikenakan. Tanpa adanya motif yang ramai, crewneck ini menawarkan kesederhanaan yang mewah dan mudah dipadupadankan.\n\nDapat Anda gunakan sebagai lapisan di atas kemeja untuk tampilan smart-casual, atau cukup dengan celana pendek untuk hari-hari santai di rumah atau kafe. Bahan kainnya cukup tebal untuk memberikan kehangatan namun tetap ringan sehingga tidak terasa berat saat dibawa bepergian. Item minimalis dengan kualitas maksimal.`,
+  },
+  {
+    id: '5',
+    name: 'Vintage Canvas Messenger',
+    price: 'Rp 95.000',
+    image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80',
+    category: 'Accessories',
+    badge: 'Utility',
+    condition: 'Good',
+    size: 'OS',
+    description: `Tas messenger kanvas vintage ini menggabungkan utilitas tinggi dengan estetika militer yang tangguh. Dibuat dari kanvas katun heavy-duty yang sangat tahan terhadap gesekan dan beban berat. Warnanya yang sudah agak pudar memberikan nuansa 'worn-in' yang sangat dicari oleh para kolektor barang-barang vintage dengan fungsionalitas modern.\n\nDilengkapi dengan beberapa kantong rahasia di bagian dalam dan kompartemen utama yang luas, tas ini mampu menampung segala kebutuhan harian Anda mulai dari buku, tablet, hingga botol air. Tali bahunya yang lebar dapat disesuaikan panjangnya dan memberikan kenyamanan meski tas dalam keadaan penuh beban. Semua gesper logam masih kokoh dan berfungsi dengan baik.\n\nSangat cocok untuk melengkapi gaya petualang urban Anda. Tas ini bukan hanya alat pembawa barang, melainkan pernyataan gaya yang kuat mengenai kecintaan Anda pada barang-barang klasik yang tahan lama. Gunakan saat bepergian ke kampus, kantor, atau sekadar jalan-jalan sore di tengah kota.`,
+  },
+];
+
+export default products;
+
+
